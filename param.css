@@ -1,0 +1,73 @@
+.cal{
+    width: 310px;
+    height: 500px;
+    border: 1px solid coral ;
+    padding: 2rem;
+    margin-top: 30px;
+    margin-left: 50px;
+    background-color: coral;
+    border-radius: 8px;
+    align-content: center;
+    ;
+}
+.cio{
+    width: 270px;
+    height: 120px;
+    padding: 10px;
+    border-radius: 6px;
+    margin-left: -19px;
+    margin-top: -10px;
+    border: 1px solid gray;
+    box-shadow: grey 5px 5px 5px 5px;
+    
+}
+.button{
+    padding: 4px; 
+    border-radius: 10px;
+    width:55px ;
+    gap: 5px;
+    height: 55px;
+    border: white;
+    background-color: white;
+}
+.button:hover{
+    background-color: gray;
+    cursor: pointer;
+}
+.button-1{
+    padding: 4px; 
+    border-radius: 10px;
+    width:55px ;
+    gap: 5px;
+    height: 55px;
+    border: white;
+    background-color: white;
+    color: orangered;
+    font-weight: 700;
+}
+.button-1:hover{
+    background-color: gray;
+    cursor: pointer;
+}
+.button-2{
+    color: white;
+   font-weight: 700;
+   background-color: orangered;
+   padding: 4px; 
+   border-radius: 10px;
+   width:55px ;
+   gap: 5px;
+   height: 55px;
+   border: white;
+}
+
+.button-2:hover{
+    background-color: gray;
+    cursor: pointer;
+}
+h1{
+    color: green;
+    font-size: 30px;
+    font-weight: 800;
+margin-left: 48px;
+}

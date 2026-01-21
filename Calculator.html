@@ -1,0 +1,43 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    
+<link rel="stylesheet" href="./bootstrap-5.3.3-dist/css/bootstrap.css">
+    <link rel="stylesheet" href="./param.css">
+</head>
+<body>
+    <h1 >Calculator</h1>
+   <div class="cal">
+    <input class="cio" id="display_1" type="text" > <br> <br> 
+    <div><input class="button" onclick="displayNumber('1')" type="button"   value="1">
+        <input class="button" onclick="displayNumber('2')"  type="button" value="2">
+        <input class="button" onclick="displayNumber('3')"  type="button" value="3">
+        <input class="button" onclick="displayNumber('4')"  type="button" value="4">
+    </div>
+    <br> 
+    <div>
+        <input class="button" onclick="displayNumber('5')"  type="button" value="5">
+     <input class="button" onclick="displayNumber('6')"  type="button" value="6">
+    <input class="button" onclick="displayNumber('7')"  type="button" value="7">
+    <input class="button" onclick="displayNumber('8')"  type="button" value="8">    
+    </div>
+    <br><div>
+        <input class="button" onclick="displayNumber('9')"  type="button" value="9">
+    <input class="button" onclick="displayNumber('0')"  type="button" value="0">
+     <input class="button-1" onclick="displayNumber('+')"  type="button" value="+">
+    <input class="button-1" onclick="displayNumber('-')"  type="button" value="-">
+    </div> <br>
+    <div><input class="button-1" onclick="displayNumber('/')"  type="button" value="/">
+        <input class="button-1" onclick="displayNumber('*')" type="button" value="x">
+        <input class="button-1" onclick="clearDisplay('C')"  type="button" value="C">
+        <input class="button-2" onclick="sumNumber('=')"  type="button" value="=">
+       </div> 
+    </div>
+    <script src="./param.js">
+
+    </script>
+    
+</body>
+</html>
